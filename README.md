@@ -69,12 +69,15 @@ Meu objetivo é desenvolver minhas habilidades e construir soluções que unam s
 ---
 
 
-<h2 align="center">📊 Estatísticas do GitHub</h2>
+
+## 📊 Estatísticas do GitHub
 
 <div align="center">
-  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=nxfontes&show_icons=true&theme=tokyonight&hide_border=true" />
 
-  <img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nxfontes&layout=compact&theme=tokyonight&hide_border=true" />
+<img src="./profile/stats.svg" width="495" alt="Estatísticas do GitHub"/>
+
+<img src="./profile/top-langs.svg" width="350" alt="Linguagens mais utilizadas"/>
+
 </div>
 
 
@@ -90,13 +93,21 @@ Meu objetivo é desenvolver minhas habilidades e construir soluções que unam s
 
 ---
 
+
 ## 📫 Vamos nos conectar?
 
 <div align="center">
 
-[![GitHub](https://img.shields.io/badge/GitHub-nxfontes-181717?style=for-the-badge&logo=github)](https://github.com/nxfontes)
+<a href="https://github.com/mxfontes" target="_blank">
+  <img src="https://img.shields.io/badge/GitHub-nxfontes-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+</a>
+
+<a href="https://www.instagram.com/nx.fontes/" target="_blank">
+  <img src="https://img.shields.io/badge/Instagram-nx.fontes-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/>
+</a>
 
 </div>
+
 
 ---
 
