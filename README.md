@@ -98,7 +98,7 @@ Meu objetivo é desenvolver minhas habilidades e construir soluções que unam s
 
 <div align="center">
 
-<a href="https://github.com/mxfontes" target="_blank">
+<a href="https://github.com/nxfontes" target="_blank">
   <img src="https://img.shields.io/badge/GitHub-nxfontes-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
 </a>
 
