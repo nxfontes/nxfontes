@@ -7,7 +7,7 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=Bem-vindo+ao+meu+GitHub!;Explorando+o+mundo+da+programa%C3%A7%C3%A3o;Desenvolvimento+Web+%26+Automa%C3%A7%C3%A3o" />
 
-[![GitHub](https://img.shields.io/badge/GitHub-mxfontes-181717?style=for-the-badge&logo=github)](https://github.com/mxfontes)
+[![GitHub](https://img.shields.io/badge/GitHub-mxfontes-181717?style=for-the-badge&logo=github)](https://github.com/nxfontes)
 
 </div>
 
