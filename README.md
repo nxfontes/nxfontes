@@ -86,9 +86,9 @@ Meu objetivo é desenvolver minhas habilidades e construir soluções que unam s
 ## 📈 Minha jornada
 
 - 🌱 Atualmente aprendendo e evoluindo em programação.
-- 💻 Desenvolvendo conhecimentos em PHP e Python.
+- 💻 Desenvolvendo conhecimentos em PHP.
 - 🌐 Explorando HTML e CSS.
-- ⚙️ Estudando lógica de programação em Ladder.
+- ⚙️ Base Técnica de programação em Ladder e Python.
 - 🎯 Buscando desenvolver projetos práticos.
 
 ---
@@ -113,8 +113,8 @@ Meu objetivo é desenvolver minhas habilidades e construir soluções que unam s
 
 <div align="center">
 
-### 💡 "A tecnologia transforma ideias em possibilidades."
+###  "O aprendizado nunca termina, e a evolução é constante."
 
-⭐ Obrigado por visitar meu perfil!
+ Obrigado por visitar meu perfil!
 
 </div>
