@@ -68,15 +68,15 @@ Meu objetivo é desenvolver minhas habilidades e construir soluções que unam s
 
 ---
 
-## 📊 Estatísticas do GitHub
+
+<h2 align="center">📊 Estatísticas do GitHub</h2>
 
 <div align="center">
+  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=nxfontes&show_icons=true&theme=tokyonight&hide_border=true" />
 
-<img height="165em" src="https://github-readme-stats.vercel.app/api?username=nxfontes&show_icons=true&theme=tokyonight&include_all_commits=true&hide_border=true&count_private=true" />
-
-<img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nxfontes&layout=compact&theme=tokyonight&hide_border=true" />
-
+  <img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nxfontes&layout=compact&theme=tokyonight&hide_border=true" />
 </div>
+
 
 ---
 
